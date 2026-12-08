@@ -1,0 +1,36 @@
+{
+  "assets": [
+    {
+      "id": "today-waterfront",
+      "file": "today-waterfront.jpg",
+      "width": 1152,
+      "height": 768,
+      "decorative": true,
+      "focalPoint": "60% 42%",
+      "attribution": "Original artwork generated for Forge with OpenAI imagegen",
+      "license": "Generated project asset; no third-party game art or reference-image crops",
+      "fallback": "Dark atmospheric gradient and solid cards"
+    },
+    {
+      "id": "mastery-boulevard",
+      "file": "mastery-boulevard.jpg",
+      "width": 1152,
+      "height": 768,
+      "decorative": true,
+      "focalPoint": "60% 42%",
+      "attribution": "Original artwork generated for Forge with OpenAI imagegen",
+      "license": "Generated project asset; no third-party game art or reference-image crops",
+      "fallback": "Dark atmospheric gradient and solid cards"
+    }
+  ],
+  "optionalMissing": [
+    "plan-dusk.webp",
+    "train-texture.webp",
+    "milestone-coast.webp",
+    "skill-core.webp",
+    "skill-compression.webp",
+    "skill-squat.webp",
+    "skill-pull.webp",
+    "skill-shoulder.webp"
+  ]
+}

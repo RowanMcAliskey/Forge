@@ -1,0 +1,19 @@
+{
+  "name": "forge-midnight-vice",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "node scripts/lint.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs && node tests/persistence-browser.mjs",
+    "dev": "node scripts/serve.mjs",
+    "test:legacy": "node tests/legacy.cjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "playwright": "1.62.1"
+  }
+}
